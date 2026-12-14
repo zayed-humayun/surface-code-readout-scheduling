@@ -1,0 +1,6 @@
+worst case is all ones, d=3 (all 256 patterns, index and EDF, 1-4 units, both preps): PASS
+worst case is all ones, d=5 (2000 random patterns, index and EDF, 1-4 units, both preps): PASS
+worst case is all ones, d=7 (2000 random patterns, index and EDF, 1-4 units, both preps): PASS
+no fixed order beats EDF, d=3 (all 40,320 orders, 1-4 units, both preps): PASS
+no fixed order beats EDF, d=5 (5000 random orders, 1-4 units, both preps): PASS
+no fixed order beats EDF, d=7 (5000 random orders, 1-4 units, both preps): PASS

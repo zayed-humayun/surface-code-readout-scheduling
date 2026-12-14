@@ -1,0 +1,8 @@
+netlist fb_top_n8_u1_prog: 2818 rounds match
+netlist fb_top_n8_u2_index: 553 rounds match
+netlist fb_top_n8_u1_edf: 565 rounds match
+netlist fb_top_n8_u3_edf: 555 rounds match
+netlist fb_top_n24_u2_prog: 300 rounds match
+netlist fb_top_n24_u1_edf: 300 rounds match
+netlist fb_top_n48_u1_prog: 300 rounds match
+netlist fb_top_n48_u2_edf: 300 rounds match

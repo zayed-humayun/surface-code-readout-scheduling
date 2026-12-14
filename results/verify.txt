@@ -1,0 +1,15 @@
+n= 8 units=1 order=prog :  2807 rounds (1363 expected misses) match on Verilator and Icarus
+n= 8 units=2 order=prog :  2801 rounds (1334 expected misses) match on Verilator and Icarus
+n= 8 units=3 order=prog :  2810 rounds (1345 expected misses) match on Verilator and Icarus
+n=24 units=1 order=prog :   885 rounds (461 expected misses) match on Verilator and Icarus
+n=24 units=2 order=prog :   890 rounds (451 expected misses) match on Verilator and Icarus
+n=24 units=4 order=prog :   896 rounds (451 expected misses) match on Verilator and Icarus
+n=48 units=1 order=prog :   872 rounds (461 expected misses) match on Verilator and Icarus
+n=48 units=3 order=prog :   882 rounds (456 expected misses) match on Verilator and Icarus
+n= 8 units=1 order=edf  :   562 rounds (272 expected misses) match on Verilator and Icarus
+n= 8 units=2 order=index:   555 rounds (270 expected misses) match on Verilator and Icarus
+n= 8 units=4 order=edf  :   566 rounds (272 expected misses) match on Verilator and Icarus
+n=24 units=1 order=edf  :   673 rounds (343 expected misses) match on Verilator and Icarus
+n=24 units=3 order=index:   671 rounds (342 expected misses) match on Verilator and Icarus
+n=48 units=2 order=edf  :   664 rounds (341 expected misses) match on Verilator and Icarus
+all 16534 rounds match the reference model

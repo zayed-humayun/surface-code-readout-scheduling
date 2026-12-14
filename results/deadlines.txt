@@ -1,0 +1,17 @@
+d=3: 8 ancillas
+  q2   X w2 layers 1-2 first use: standard  0  alap  0 cycles
+  q9   Z w4 layers 1-4 first use: standard  6  alap  6 cycles
+  q11  X w4 layers 1-4 first use: standard  0  alap  0 cycles
+  q13  Z w2 layers 3-4 first use: standard 26  alap 26 cycles
+  q14  Z w2 layers 1-2 first use: standard  6  alap  6 cycles
+  q16  X w4 layers 1-4 first use: standard  0  alap  0 cycles
+  q18  Z w4 layers 1-4 first use: standard  6  alap  6 cycles
+  q25  X w2 layers 3-4 first use: standard  0  alap 20 cycles
+  first-use offsets (standard): [(0, 4), (6, 3), (26, 1)]
+  first-use offsets (alap):     [(0, 3), (6, 3), (20, 1), (26, 1)]
+d=5: 24 ancillas
+  first-use offsets (standard): [(0, 12), (6, 10), (26, 2)]
+  first-use offsets (alap):     [(0, 10), (6, 10), (20, 2), (26, 2)]
+d=7: 48 ancillas
+  first-use offsets (standard): [(0, 24), (6, 21), (26, 3)]
+  first-use offsets (alap):     [(0, 21), (6, 21), (20, 3), (26, 3)]
